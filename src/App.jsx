@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AgentProvider, useAgent } from './hooks/useAgent';
 import Onboarding from './components/Onboarding';
 import HUD from './components/HUD';
@@ -51,9 +51,9 @@ function AppRoutes() {
 export default function App() {
   return (
     <AgentProvider>
-      <BrowserRouter>
+      <HashRouter>
         <AppRoutes />
-      </BrowserRouter>
+      </HashRouter>
     </AgentProvider>
   );
 }
